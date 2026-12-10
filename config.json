@@ -1,0 +1,8 @@
+{
+  "feishin_port": 4333,
+  "feishin_username": "YOUR_FEISHIN_USERNAME",
+  "feishin_password": "YOUR_FEISHIN_PASSWORD",
+  "discord_client_id": "YOUR_DISCORD_APPLICATION_ID",
+  "discord_small_image": "logo",
+  "discord_small_text": "feishin.rpc"
+}
